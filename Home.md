@@ -134,3 +134,4 @@ C | 192.168.0.0/24 - 192.168.255.0/24
 
 ### Looginen ja fyysinen osoite
 
+![kotiverkko drawio](https://github.com/user-attachments/assets/3253eca9-c522-4205-8712-da5dd0d7aa62)
