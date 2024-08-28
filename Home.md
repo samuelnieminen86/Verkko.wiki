@@ -115,3 +115,7 @@ Taulukon kolmessa ensimmäisessä esimerkissä verkko- ja koneosan raja menee ok
 *`01` koneosoite 1, desimaalilukuna
 *`10` koneosoite 2, desimaalilukuna
 *`11` suunnattu levitysosoite 3,  desimaalilukuna
+
+Yliverkotuksessa (supernetting) yhdistetään peräkkäisiä osoitesarjoja toisiinsa. Yleensä tätä tehdään C-luokkien osoitteila. Esim. käytössä on 102.168.-alkuisia luokkia.
+
+192.168.0.0/24 ja 192.168.1.0/24 voidaan yhdistää toisiinsa pienentämällä maski 23 bittiin. Tällöin syntyy uusi verkko 192.168.0.0/23, jonka verko-osoite on 192.168.0.0 ja levitysosoite 192.168.1.255. Tällöin saadaan aikaseksi n. 500 koneen verkko. Jos
