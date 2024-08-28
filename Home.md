@@ -156,6 +156,6 @@ Kun tietokone haluaa lähettää dataa toiselle tietokoneelle, se selvittää en
 1. Verrataan omaa IP-osoitetta ja maskia toisen koneen IP-osoitteeseen ja _omaan_ maskiin
 2. Jos tulos ei ole sama, vastaanottaja on toisessa verkossa ja paketti pitää lähettää lähimmälle reitittimelle eli ns. oletusyhdyskäytävälle.
 3. Katsotaan omista asetuksista, mikä on tämän reitittimen IP-osoite
-4. Kysytään ARP-kyselyllä reitittimen fyysinen ospote
+4. Kysytään ARP-kyselyllä reitittimen fyysinen osoite
 5. Lähetetään paketti reitittimen fyysiseen osoitteeseen
 
