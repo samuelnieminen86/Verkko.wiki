@@ -111,14 +111,19 @@ Esimerkkejä seuraavassa taulukossa:
 
 Taulukon kolmessa ensimmäisessä esimerkissä verkko- ja koneosan raja menee okteteittain. Viimeisessä on tehty maksimaalinen aliverkotus. Koneosaan jää ainoastaan 2 bittiä.
 
+*`00` verkko-osoite 0, desimaalilukuna
+
+*`01` koneosoite 1, desimaalilukuna
+
+*`10` koneosoite 2, desimaalilukuna
+
+*`11` suunnattu levitysosoite 3,  desimaalilukuna
+
+
 
 ![kotiverkko drawio](https://github.com/user-attachments/assets/7bd62c03-a996-4e34-813f-3e0d8c385f50)
 
 
-*`00` verkko-osoite 0 desimaalilukuna
-*`01` koneosoite 1, desimaalilukuna
-*`10` koneosoite 2, desimaalilukuna
-*`11` suunnattu levitysosoite 3,  desimaalilukuna
 
 Yliverkotuksessa (supernetting) yhdistetään peräkkäisiä osoitesarjoja toisiinsa. Yleensä tätä tehdään C-luokkien osoitteila. Esim. käytössä on 192.168.-alkuisia luokkia.
 
