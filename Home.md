@@ -160,7 +160,7 @@ Kun tietokone haluaa lähettää dataa toiselle tietokoneelle, se selvittää en
 1. Verrataan omaa IP-osoitetta ja maskia toisen koneen IP-osoitteeseen `github.com
 140.82.121.3` ja _omaan_ maskiin
 2. Jos tulos ei ole sama, vastaanottaja on toisessa verkossa ja paketti pitää lähettää lähimmälle reitittimelle eli ns. oletusyhdyskäytävälle.
-3. Katsotaan omista asetuksista, mikä on tämän reitittimen IP-osoite 192.168.253.1`,
+3. Katsotaan omista asetuksista, mikä on tämän reitittimen IP-osoite `192.168.253.1`,
 4. Kysytään ARP-kyselyllä reitittimen fyysinen osoite
 5. Lähetetään paketti reitittimen fyysiseen osoitteeseen `c8-cb-b8-de-6b-00`.
 
