@@ -142,5 +142,7 @@ C | 192.168.0.0/24 - 192.168.255.0/24
 
 
 ### Looginen ja fyysinen osoite
+Kun tietokone haluaa lähettää dataa toiselle tietokoneelle, se selvittää ensin ovatko IP-osoitteet samassa verkossa.
 
+1. Verrataan omaa IP-osoitetta ja maskia toisen koneen IP-osoitteeseen ja _omaan_ maskiin
 
