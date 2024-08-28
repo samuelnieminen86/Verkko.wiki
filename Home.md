@@ -99,3 +99,8 @@ Verkon osoitteessa kaikki bitit ovat 0-bittejä. Esim. luokan verkon verkko-osoi
  
 #### Levitysosoite
 Kaikille koneille osoitetut viestit lähetetään IP-osoitteeseen, jonka koneosan kaikki bitit ovat 1-bittejä. Luokan verkossa se on '192.168.253.255/24' ,jossa viimeinen oktetti on binäärimuodossa '11111111'  ja desimaaliluvussa 255. Tästä osoitteesta käytetään yleensä nimitystä **broadcast-osoite**. Täsmällinen termi olisi sunnattu levitysosoita (directed broadcast). Tämän lisäksi puhutaan yleislevitysosoitteesta ( broadcast address), jonka avulla lähetetään viesti kaikkien verkkojen kaikille koneille. Osoite on silloin '255.255.255.255'. Tällä osoitteella varustettuna liikennettä ei saa päästää oman organisaation ulkopuolelle.
+
+Esimerkkejä seuraavassa taulukossa:
+| Verkko | Verkon osoite | Suunnattu levitysosoite |
+|---|---|---|
+10.66.0.62/16
