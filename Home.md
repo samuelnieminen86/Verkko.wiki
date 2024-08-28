@@ -111,6 +111,10 @@ Esimerkkejä seuraavassa taulukossa:
 
 Taulukon kolmessa ensimmäisessä esimerkissä verkko- ja koneosan raja menee okteteittain. Viimeisessä on tehty maksimaalinen aliverkotus. Koneosaan jää ainoastaan 2 bittiä.
 
+
+![kotiverkko drawio](https://github.com/user-attachments/assets/7bd62c03-a996-4e34-813f-3e0d8c385f50)
+
+
 *`00` verkko-osoite 0 desimaalilukuna
 *`01` koneosoite 1, desimaalilukuna
 *`10` koneosoite 2, desimaalilukuna
@@ -134,4 +138,4 @@ C | 192.168.0.0/24 - 192.168.255.0/24
 
 ### Looginen ja fyysinen osoite
 
-![kotiverkko drawio](https://github.com/user-attachments/assets/3253eca9-c522-4205-8712-da5dd0d7aa62)
+
