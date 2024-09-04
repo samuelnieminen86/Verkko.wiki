@@ -25,3 +25,5 @@ Kuvassa näkyy kapseloinnin periaate. Ethernet-kehys kuljettaa sisällään IP-p
 
 ## Porttinumerot ja socketit
 Soketti (socket) tarkoittaa sananmukaisesti pistotulppaa. Töpselissä on kaksi nastaa. Samoin tietoliikenneyhteys muodostuu kahden tiedon; IP-osoitteen ja porttinumeron perusteella. Palvelinsovelluksilla on aina tietty kiinteä porttinumero. Esim. Web-sovellusten http:n porttinumero on 80, SQL serverin 1433, asiakasohjelma, kuten selain käyttää dynaamisia porttinumeroita, eli jotain vapaata numeroa, joka ei ole käytössä. Kun selain muodostaa yhteyden web-palvelimeen IP-osoitteen ja TCP-porttinumeron `80` perusteella. Samalla se ilmoittaa IP-osoitteensa IP-datagramissa ja sen portin numeron, johon haluaa ladatun sivun TCP-segmentin lähettäjän porttinumeron avulla.
+
+Porttinumeroita voi tarkastella komennolla `netstat`. Se kertoo, mitä soketteja on käytössä. Palvelimen portit, eli ns. kuuntelevat portit voi selvittää komennolla `netstat -a`.
