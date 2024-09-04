@@ -10,3 +10,5 @@ Edellisessä kuvassa näkyy TCP/IP-protokollapinon rakenne. Ylin kerros on ns. s
 TCP on tarkoitettu suurempien ja luotettavuutta vaativien datansiirto-operaatioiden suorittamiseen. UDP taas on suunniteltu lyhyiden viestien lähettämiseen.
 
 Internet-kerros huolehtii reitityksestä IP-isoitteiden verkko-osan perusteella. **ICMP (Internet Control Message Protocol)** mahdollistaa verkon aktiivilaitteiden ja tarvittaessa tietokoneiden asetusten muuttamisen tai muutoksista ilmoittamisen. **PING (Packet Internet Grapher)** Käyttää ICMP-protokollaa. **IGMP (Internet Group Management Protocol)** mahdollistaa ryhmäosoitteiden ylläpidon (D-luokan osoitteet). **GRE (Generic Routing Encapsulation)** mahdollistaa erilaisten VPN-ratkaisujen (Virtual Private Network) toiminnan.
+
+Liityntäkerroksen Ethernet-protokolla tarjoaa fyysiset MAC-osoitteet lähiverkkokäyttöön ja sen avulla varmistetaan, että vastaanotetut datapakerit ovat ehjiä.
