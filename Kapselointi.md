@@ -6,3 +6,5 @@ Tietoliikenteessä käytetään samanaikaisesti useita eri tiedonsiirtoon liitty
 
 
 Edellisessä kuvassa näkyy TCP/IP-protokollapinon rakenne. Ylin kerros on ns. sovelluskerros, jossa toimivat palvelinohjelmistojen protokollat, kuten web:n **http (hyperText Transfer Protocol)** ja **https (Secure Hypertext Transfer Protocol)**. Tukihenkilö ei joudu ottamaan kantaa näiden protokollien toimintaan muuten kuin palomuurisääntöjen yhteydessä. Kuljetuskerroksella toimii kaksi protokollaa **TCP Transmission Control Protocol** ja **UDP (User Datagram Protocol)**. Niiden tehtävänä on pilkkoa asiakkaa ja palvelimen välinen datavirta järkevän kokoisiin tiedonsiirtoyksiköihin (protocol data unit) eli ns. paketteihin (packet).
+
+TCP on tarkoitettu suurempien ja luotettavuutta vaativien datansiirto-operaatioiden suorittamiseen. UDP taas on suunniteltu lyhyiden viestien lähettämiseen.
