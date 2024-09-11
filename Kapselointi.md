@@ -71,7 +71,8 @@ Työaseman täytyy tietää palvelimen IP-osoite ja palvelinohjelman käyttämä
 Edellisessä kuvassa työasemat käyttävät intranet-osoitteita, joista ei voi todellisuudessa käydä suoraan internet-liikennettä. Työaseman IP-osoite pitää vaihtaa julkiseksi IP-osoitteeksi ennen reititystä internetiin. IPv4-toteutuksissa tämä tehdään yleensä reitittimeen asennetun NAT-palvelimen (Network Address Translator avulla. Alkuperäinen NAT toimii siten, että organisaatiolla on esim. 100kpl julkisia IP-osoitteita, jotka annetaan koneille silloin, kun ne liikennöivät internetiin. Nykyisin kuitenkin käytetään NAPT-palvelua (Network Address and Port Translation), jossa kaikki sisäverkon koneet käyttävät internet-liikenteessä reitittimen julkista IP-osoitetta ja muutettua porttinumeroa. Tästä saatetaan käyttää myös lyhennettä PAT (Port Address Translation). Arkikielessä terminä on yleensä pelkkä NAT.
 
 
-![socketit NAT välissä drawio](https://github.com/user-attachments/assets/585cdd8a-c190-454e-b568-6f5b1bcfa9e3)
+![socketit NAT välissä drawio](https://github.com/user-attachments/assets/75581353-0186-417c-8ec1-24ec85518370)
+
 
 
 Kuvassa NAPT-palvelin luo uudet soketit paluupaketteja varten. Niissä vastaanottajana on Reititin-NAPT-palvelimen julkinen IP-osoite ja jokainen yhteys saa uuden porttinumeron, esim 10 000 eteenpäin. Yhteyksien ylläpito perustuu yksinkertaiseen taulukkoon:
