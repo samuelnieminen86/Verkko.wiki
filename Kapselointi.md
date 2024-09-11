@@ -31,7 +31,6 @@ Porttinumeroita voi tarkastella komennolla `netstat`. Se kertoo, mitä soketteja
 
 ```shell
 
- 192.168.253.101:55504  13.107.246.254:https   CLOSE_WAIT
   TCP    192.168.253.101:55563  93:https               ESTABLISHED
   TCP    192.168.253.101:55672  a23-218-92-72:https    CLOSE_WAIT
   TCP    192.168.253.101:55674  40.101.1.34:https      ESTABLISHED
