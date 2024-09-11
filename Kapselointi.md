@@ -76,7 +76,7 @@ Edellisessä kuvassa työasemat käyttävät intranet-osoitteita, joista ei voi 
 
 Kuvassa NAPT-palvelin luo uudet soketit paluupaketteja varten. Niissä vastaanottajana on Reititin-NAPT-palvelimen julkinen IP-osoite ja jokainen yhteys saa uuden porttinumeron, esim 10 000 eteenpäin. Yhteyksien ylläpito perustuu yksinkertaiseen taulukkoon:
 
-|Alkuperäinen | Muutettu|
-|---|---|
-| Lähettäjä | Vastaanottaja | Lähettäjä | Vastaanottaja |
+|Alkuperäinen lähettäjä | Alkuperäinen vastaanottaja | Muutettu lähettäjä | Muutettu vastaanottaja |
 |---|---|---|---|
+192.168.253.100 : 32101 | 135.181.140.230 : 447 | 83.138.183.2 : 10001 | 135.181.140.230 : 447
+192.168.253.150 : 12550 | 135.181.140.230 : 447 | 83.138.183.2 : 10002 | 135.181.140.230 : 447
