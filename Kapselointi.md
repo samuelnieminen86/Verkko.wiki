@@ -58,4 +58,4 @@ Porttinumeroita voi tarkastella komennolla `netstat`. Se kertoo, mitä soketteja
 
 ```
 
-
+Jos tilana on `ESTABLISHED` koneesta on aktiivinen yhteys toiseen laitteeseen `TIME_WAIT`-tila kertoo, että yhteyttä ollaan lopettamassa, mutta odotetaan vielä mahdollisesti puuttuvia paketteja. `CLOSE_WAIT`-tilassa yhteyden aloittaja on ilmoittanut katkaisevansa yhteyden, mutta odottaa toisen pään ilmoittavan myös yhteyden katkaisemisesta `LISTENING` kertoo, että koneessa on palvelinsovellus, joka käyttää porttia ja ottaa vastaan yhteyksiä ulkopuolelta.
