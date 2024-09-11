@@ -74,3 +74,9 @@ Edellisessä kuvassa työasemat käyttävät intranet-osoitteita, joista ei voi 
 ![socketit NAT välissä drawio](https://github.com/user-attachments/assets/00d34caa-bb43-438e-b964-96eb8128fa66)
 
 
+Kuvassa NAPT-palvelin luo uudet soketit paluupaketteja varten. Niissä vastaanottajana on Reititin-NAPT-palvelimen julkinen IP-osoite ja jokainen yhteys saa uuden porttinumeron, esim 10 000 eteenpäin. Yhteyksien ylläpito perustuu yksinkertaiseen taulukkoon:
+
+|Alkuperäinen | Muutettu|
+|---|---|
+| Lähettäjä | Vastaanottaja | Lähettäjä | Vastaanottaja |
+|---|---|---|---|
