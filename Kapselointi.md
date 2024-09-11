@@ -27,3 +27,36 @@ Kuvassa näkyy kapseloinnin periaate. Ethernet-kehys kuljettaa sisällään IP-p
 Soketti (socket) tarkoittaa sananmukaisesti pistotulppaa. Töpselissä on kaksi nastaa. Samoin tietoliikenneyhteys muodostuu kahden tiedon; IP-osoitteen ja porttinumeron perusteella. Palvelinsovelluksilla on aina tietty kiinteä porttinumero. Esim. Web-sovellusten http:n porttinumero on 80, SQL serverin 1433, asiakasohjelma, kuten selain käyttää dynaamisia porttinumeroita, eli jotain vapaata numeroa, joka ei ole käytössä. Kun selain muodostaa yhteyden web-palvelimeen IP-osoitteen ja TCP-porttinumeron `80` perusteella. Samalla se ilmoittaa IP-osoitteensa IP-datagramissa ja sen portin numeron, johon haluaa ladatun sivun TCP-segmentin lähettäjän porttinumeron avulla.
 
 Porttinumeroita voi tarkastella komennolla `netstat`. Se kertoo, mitä soketteja on käytössä. Palvelimen portit, eli ns. kuuntelevat portit voi selvittää komennolla `netstat -a`.
+
+
+```shell
+
+ 192.168.253.101:55504  13.107.246.254:https   CLOSE_WAIT
+  TCP    192.168.253.101:55563  93:https               ESTABLISHED
+  TCP    192.168.253.101:55672  a23-218-92-72:https    CLOSE_WAIT
+  TCP    192.168.253.101:55674  40.101.1.34:https      ESTABLISHED
+  TCP    192.168.253.101:55675  40.101.1.34:https      ESTABLISHED
+  TCP    192.168.253.101:55676  13.107.226.53:https    CLOSE_WAIT
+  TCP    192.168.253.101:55693  52.167.160.43:https    TIME_WAIT
+  TCP    192.168.253.101:55694  a2-21-189-128:https    ESTABLISHED
+  TCP    192.168.253.101:55701  cdn-185-199-108-154:https  ESTABLISHED
+  TCP    192.168.253.101:55703  cdn-185-199-109-154:https  ESTABLISHED
+  TCP    192.168.253.101:55704  cdn-185-199-110-133:https  ESTABLISHED
+  TCP    192.168.253.101:55705  mad06s09-in-f138:https  TIME_WAIT
+  TCP    192.168.253.101:55706  cdn-185-199-109-154:https  ESTABLISHED
+  TCP    192.168.253.101:55707  lb-140-82-112-22-iad:https  ESTABLISHED
+  TCP    192.168.253.101:55708  lb-140-82-114-26-iad:https  ESTABLISHED
+  TCP    192.168.253.101:55713  13.69.109.131:https    ESTABLISHED
+  TCP    [::]:135               a253-01:0              LISTENING
+  TCP    [::]:445               a253-01:0              LISTENING
+  TCP    [::]:623               a253-01:0              LISTENING
+  TCP    [::]:2179              a253-01:0              LISTENING
+  TCP    [::]:3389              a253-01:0              LISTENING
+  TCP    [::]:7680              a253-01:0              LISTENING
+  TCP    [::]:8005              a253-01:0              LISTENING
+  TCP    [::]:16992             a253-01:0              LISTENING
+  TCP    [::]:47001             a253-01:0              LISTENING
+
+```
+
+
