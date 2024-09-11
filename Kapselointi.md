@@ -60,5 +60,8 @@ Porttinumeroita voi tarkastella komennolla `netstat`. Se kertoo, mitä soketteja
 
 Jos tilana on `ESTABLISHED` koneesta on aktiivinen yhteys toiseen laitteeseen `TIME_WAIT`-tila kertoo, että yhteyttä ollaan lopettamassa, mutta odotetaan vielä mahdollisesti puuttuvia paketteja. `CLOSE_WAIT`-tilassa yhteyden aloittaja on ilmoittanut katkaisevansa yhteyden, mutta odottaa toisen pään ilmoittavan myös yhteyden katkaisemisesta `LISTENING` kertoo, että koneessa on palvelinsovellus, joka käyttää porttia ja ottaa vastaan yhteyksiä ulkopuolelta.
 
+
 ![socketit drawio](https://github.com/user-attachments/assets/d8cd6d28-1c64-4d96-9319-d70da0720cce)
 
+
+Työaseman täytyy tietää palvelimen IP-osoite ja palvelinohjelman käyttämä kuljetusprotokolla (TCP tai UDP) ja porttinumero. Ensimmäisen viestin yhteydessä palvelin saa tietää, mihin porttiin ja IP-osoitteeseen työasemalle vastataan (return socket).
