@@ -109,3 +109,13 @@ view FILE           - sort an 'ls' output file and view it with pg
 exit            - exit the program
 
 ```
+
+`nslookup www.raseko.fi 8.8.8.8` komennolla kysytään rasekon web-palvelimen tietoja Googlen DNS-palvelimelta
+`8.8.8.8`.
+
+
+![DNS forward drawio](https://github.com/user-attachments/assets/68cb67c1-d8a0-405e-8206-494062b2c21b)
+
+
+Koneen asetuksissa on määritelty käytettävissä olevat DNS-palvelimet. Yleensä ne ovat AD-integroituja oman sisäverkon / organisaation DNS-palvelimet. Niiden tehtävänä on vastata oman organisaation koneita koskeviin kyselyihin. Jos kysytään ulkopuolisten (internetissä olevien) koneiden osoitteita, kysely ohjataan oman operaattorin DNS-palvelimelle. Niiden välimuistista tieto löytyy suurella todennäköisyydellä. Jos tietoa ei saada kysytään osoitetta juuritason palvelimilta.
+
