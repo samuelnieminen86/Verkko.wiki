@@ -114,7 +114,8 @@ exit            - exit the program
 `8.8.8.8`.
 
 
-![DNS forward drawio](https://github.com/user-attachments/assets/68cb67c1-d8a0-405e-8206-494062b2c21b)
+![DNS forward drawio](https://github.com/user-attachments/assets/418c33b2-b48e-4656-801e-19049469b9bd)
+
 
 
 Koneen asetuksissa on määritelty käytettävissä olevat DNS-palvelimet. Yleensä ne ovat AD-integroituja oman sisäverkon / organisaation DNS-palvelimet. Niiden tehtävänä on vastata oman organisaation koneita koskeviin kyselyihin. Jos kysytään ulkopuolisten (internetissä olevien) koneiden osoitteita, kysely ohjataan oman operaattorin DNS-palvelimelle. Niiden välimuistista tieto löytyy suurella todennäköisyydellä. Jos tietoa ei saada kysytään osoitetta juuritason palvelimilta.
