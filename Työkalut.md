@@ -114,7 +114,7 @@ exit            - exit the program
 `8.8.8.8`.
 
 
-![DNS forward drawio](https://github.com/user-attachments/assets/418c33b2-b48e-4656-801e-19049469b9bd)
+![DNS forward drawio](https://github.com/user-attachments/assets/07897ea7-8d56-4a55-953b-d19726da75fd)
 
 
 
