@@ -121,7 +121,8 @@ exit            - exit the program
 
 Koneen asetuksissa on määritelty käytettävissä olevat DNS-palvelimet. Yleensä ne ovat AD-integroituja oman sisäverkon / organisaation DNS-palvelimet. Niiden tehtävänä on vastata oman organisaation koneita koskeviin kyselyihin. Jos kysytään ulkopuolisten (internetissä olevien) koneiden osoitteita, kysely ohjataan oman operaattorin DNS-palvelimelle. Niiden välimuistista tieto löytyy suurella todennäköisyydellä. Jos tietoa ei saada kysytään osoitetta juuritason palvelimilta.
 
-## NETSTAT Komennolla selvitetään, mitä yhteyksiä (soketteja) on käytössä. `-a` -parametria käyttämällä nähdään myös palvelinsovellusten yhteyksiä vastaanottavien (kuuntelevien) porttien numerot. Komennon ohje näyttää seuraavalta
+## NETSTAT
+Komennolla selvitetään, mitä yhteyksiä (soketteja) on käytössä. `-a` -parametria käyttämällä nähdään myös palvelinsovellusten yhteyksiä vastaanottavien (kuuntelevien) porttien numerot. Komennon ohje näyttää seuraavalta
 
 ```
 
