@@ -20,7 +20,7 @@ Työkalua käytetään testipakettien lähettämiseen. Kun yhteyttä halutaan te
 
 `ping /?` näyttää komennon syntaksin ja käytettävissä olevat parametrit.
 
-```shell
+```
 
 C:\Users\samuel.nieminen>ping /?
 
