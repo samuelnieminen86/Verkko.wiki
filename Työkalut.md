@@ -178,6 +178,31 @@ Näyttää koneen käytössä olevat asetukset. Jos ne on saatu DHCP-palvelimelt
 `ipconfig /all` näyttää kaikkien verkkokorttien asetukset, myös virtuaalikorttien. `ipconfig /release` poistaa DHCP-palvelimelta saadut asetukset käytöstä. `ipconfig /renew` pyytää palvelimelta uudet asetukset.
 
 
+## TRACERT (Linuxissa TRACEROUTE)
+Selvittää kahden koneen välillä olevat reitittimet
+
+```
+
+C:\Windows\System32>tracert www.raseko.fi
+
+Tracing route to fi-rantala.seravo.com [135.181.132.118]
+over a maximum of 30 hops:
+
+  1    <1 ms    <1 ms    <1 ms  192.168.253.1
+  2    <1 ms    <1 ms    <1 ms  192.168.66.1
+  3     1 ms     5 ms     8 ms  62-183-143-129.co.dnainternet.fi [62.183.143.129]
+  4    12 ms     2 ms     7 ms  inet-sr2x.o.dnaip.fi [62.78.106.251]
+  5     4 ms     4 ms     4 ms  dna.ficix1.ficix.fi [193.110.226.20]
+  6     5 ms     5 ms     6 ms  hetzner.ficix1.ficix.fi [193.110.226.44]
+  7     5 ms     5 ms     5 ms  core31.hel1.hetzner.com [213.239.224.38]
+  8     5 ms     5 ms     5 ms  ex9k2.dc4.hel1.hetzner.com [213.239.252.210]
+  9     *        *     ^C
+
+```
+
+Kuvasta nähdään, että ensimmäinen reititin on koneen oletusthdyskäytävä (default gateway) `192.168.253.1`, josta liikenne menee edelleen Rasekon sisäverkon reitittimelle `192.168.66.1`. Seuraava IP-osoite on julkinen ja laitteella on myös nimi, joka kertoo sen kuuluvan DNA:lle **FICIX** (Finnish Internet Exchange) on suomalaisten internetoperaattoreiden omistama yritys, joka huolehtii operaattoriverkkojen välisestä reitityksestä. 
+
+
 
 
 
