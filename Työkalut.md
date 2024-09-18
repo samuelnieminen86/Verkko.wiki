@@ -3,7 +3,7 @@ Verkon toiminnan selvittämiseen ja vianhakuun valmiit perustyökalut. Ne ovat p
 
 | Ohjelma | Käyttötarkoitus |
 |---|---|
-PING (Packet Internet Groper | Lähettää yhteyden testauspaketin kohdejärjestelmälle
+PING (Packet Internet Groper) | Lähettää yhteyden testauspaketin kohdejärjestelmälle
 NSLOOKUP | Lähettää kyselyitä DNS-palvelimille
 NETSTAT | Selvittäää yhteyksien tilan ja kuuntelussa olevat palvelinportit
 IPCONFIG (Windows) IFCONFIG (Linux) | Koneen IP-asetukset ja MAC-osoitteet
